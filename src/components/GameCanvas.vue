@@ -1,5 +1,5 @@
 <template>
-  <div>Tab W,A,S,D to start game</div>
+  <div>Tab W,A,S,D to start game test</div>
   <canvas
     ref="canvasRef"
     :width="SCENE.WIDTH"
